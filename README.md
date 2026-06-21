@@ -79,7 +79,7 @@ Associate at Wipro | M.Tech CNIS @ Andhra University 🎓 | Java Developer | Cyb
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn]([https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://www.linkedin.com/in/geddam-gowridhar-2306a927b?utm_source=share_via&utm_content=profile&utm_medium=member_android))](YOUR_LINKEDIN_URL)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Geddam-Gowridhar)
 
